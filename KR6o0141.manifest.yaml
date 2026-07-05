@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0141_000.yaml, hash: 'sha256:2920144cc92a60cf2f65ef3a60baf8a2c30c1ee05656456d85e3a1c8f6527dd8'}
-  - {seq: 1, filename: KR6o0141_001.yaml, hash: 'sha256:2e1ad5e90926490f6ced4e409ae40aac3bae0f31a3339325856a9c9a4307b966'}
+  - {seq: 1, filename: KR6o0141_001.yaml, hash: 'sha256:e6e020f4f33afbd4830ffb706ab3efcb6c2e70d131be07ea5d58a40dc4591ef8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6o0141_001.markers.yaml, hash: 'sha256:9bbe633aaaad0370fb328604be939a5ea40363f0f3d96e243a57e3b88337666b'}
+  - {seq: 0, role: markers, filename: assets/KR6o0141_000.markers.yaml, hash: 'sha256:ec23aa2639c9abe904a279d4d1769bd1333134c4777b87bdc678f0c4293a2032'}
+  - {seq: 1, role: markers, filename: assets/KR6o0141_001.markers.yaml, hash: 'sha256:e45d12a5dcaa1351c118aa5e105faa5d229175d78e61b94958c89c415f15c768'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 賢聖集伽陀一百頌
   type: juan
   level: 1
-hash: sha256:f8b9442700053be99ce197429daf1b4c6c45c294675704043ebd51baa152cde1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1625507cef75acdef9bab7ec3a54e3315de1220090a4d233dd9c378e20bb7a83
